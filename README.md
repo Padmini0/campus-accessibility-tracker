@@ -338,6 +338,20 @@ Open the local URL displayed in the terminal, usually:
 ```text
 http://localhost:5173
 ```
+LOGIN CREDENTIALS
+
+student
+anshikapandey@jklu.edu.in
+anshika123
+
+admin
+padmini@jklu.edu.in
+padmini123
+
+staff
+nandinimittal@jklu.edu.in
+nandini123
+
 
 **Note:** The application also requires the corresponding Supabase database schema, SQL functions, triggers, RLS policies and authentication configuration to be set up.
 
